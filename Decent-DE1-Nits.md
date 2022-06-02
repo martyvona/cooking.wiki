@@ -1,6 +1,16 @@
-Basecamp: Wha?
+## Basecamp: Wha?
+[This](https://3.basecamp.com/3671212/buckets/7351439/messages/4991987066) pretty much sums it up.  Basecamp is not designed or intended for what Decent is using it for.  It's not pretty and IMO it's not fun.  I understand and admire that Decent is fostering a community of users.  And I *greatly* appreciate the almost always kind, prompt, and useful responses and that John Buckman and many other Decent employees frequently post.
 
-There is no actual manual.
+I bet Basecamp kind of grew organically.  It probably made perfect sense back in a time when the company plus community (beta testers etc) were just a few dozen or maybe a few hundred people.  But there are more than 5k members now, and basecamp is definitely showing its limitations.  Also see: [there is no actual manual](#there-is-no-actual-manual).
+
+As a professional software developer it was quite confusing to me that I kept seeing references to Decent's Basecamp as I was doing pre-buy research.  Why would decent expose their basecamp to their user community?  Isn't basecamp a thing designed for internal collaboration within company teams?  Was I just mistaken about what Basecamp currently actually is or can be?  Nope, not really.  Is Decent trying to get their users to crowdsource things like documentation and support that they should be doing on their own?  Yes, a bit, though they are forthcoming with support whenever asked.  Why is the Decent basecamp a gated community?  I guess there may be reasons but it rubs me the wrong way a little, and it has practical downsides like not being effectively google-able, and inevitably leading to splinter communities like what seems to be going on over in the massive and useful (and google-able) but kind of hard to explore forums on [home-barista.com](https://www.home-barista.com/forums/search.php?keywords=de1), where searching for "de1" currently returns almost 4k matches, presented about 10 per page in reverse chronological order.
+
+## There is no actual manual.
+Ok.  I get it.  Written documentation is not Decent's strong suit.  Or maybe it's even a corner they are consciously cutting.  No, I don't want a paper manual, and I'm fine that there was not even the slightest hint of physical documentation in the box.  But.  There should be an online manual.  It should be accessible *before purchase*.  Currently you get access to the private Basecamp only after purchase.
+
+Currently what decent is bizarrely calling their "manual" is actually a haphazard wiki on basecamp.  Mmkay.  It is faaaar from comprehensive.  A lot of the pages are actually just embedded youtube videos, which have a lot of interesting content, but often don't actually answer my questions, and sap my time and energy to wade through.  The "manual" does not seem to answer fundamental questions like what are the precise rules of a pressure or flow profile (e.g. how is the decision made to transition from "pre-infuse" to "hold" in a flow profile)?  How to save (and particularly how to revert) changes to profiles (the video for this one is particularly frustrating)? Whether there is a low-water sensor (there is, and it's based on pressure, but I had to wade through a long video to answer that, which was one of my pre-buy questions)? Or even: how to actually use the sliders that are pervasive in the app?
+
+Decent: please create and maintain a comprehensive, well organized, hierarchical, written (not video) manual with illustrations and everything.  And please don't gate access to it.  It should say all there is to say about each bit of user-exposed hardware on the machine and each and every feature and function of the tablet.
 
 Why is the front panel power button a toggle switch?
 
@@ -51,4 +61,10 @@ The firmware and tablet app are already out of date at unboxing.
 I selected fedex shipping but got UPS.
 
 Shipping did not require signature.
+
+Sometimes the app UI has glitches such as incorrect blank areas.
+
+Why does the app sometimes tell me to use the grouphead controller to do things?
+
+I don't understand the division of labor between the tablet app and the firmware.
 
