@@ -17,17 +17,17 @@ It took me some time to figure this out (I mean, like maybe a week).  There is a
 Another major factor is that the DE1 *is capable* of all these different use-cases (and many more).  This is quite different for someone like me that has been making espresso and lattes with a Rancilio Silvia for the last dozen or so years.  Yes, with care, it's possible to get a traditional machine to do various things.  But my experience was that it was simply challenging enough to get espresso (and steamed milk) that simply met the threshold of *drinkable*, that was really the only pertinent goal and workflow.  Dial in the grind and otherwise hone a best-practice workflow and try to repeat that consistently every time.  Now, I knew that the DE1 was very flexible (as John Buckman says, it was partly intended to be a coffee "[Turing Machine](https://www.youtube.com/watch?v=GKA2COJRt6M&t=483s)", aka a universal machine that could be programmed to behave in a wide variety of ways), and that's part of why I ultimately chose it over other machines.  I think I had a vague notion that there'd be perhaps two workflows I'd want to figure out&mdash;lattes and espressos.  But I kind of forgot even that in the flurry of excitement as I started to use the machine.  So here I am not only remembering that, but also noticing that the "espresso" case really needed to be further broken down.
 
 ## A Nice Latte
-Level of Pre-Caffeination: none;
+Suitable level of pre-caffeination: none;
 Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): yes, if grind is already reasonably dialed in
 
 ## Old School Thick Espresso
-Level of Pre-Caffeination: moderate to high;
-Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
+Suitable level of pre-caffeination: moderate to high;
+Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
 
 ## Modern Tasty Espresso
-Level of Pre-Caffeination: low to moderate;
-Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
+Suitable level of pre-caffeination: low to moderate;
+Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
 
 ## Emulating Other Machines
-Level of Pre-Caffeination: high;
-Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
+Suitable level of pre-caffeination: high;
+Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
