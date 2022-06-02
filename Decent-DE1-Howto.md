@@ -18,16 +18,16 @@ Another major factor is that the DE1 *is capable* of all these different use-cas
 
 ## A Nice Latte
 Suitable level of pre-caffeination: none;
-Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): yes, if grind is already reasonably dialed in
+Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): yes, if grind is already reasonably dialed in.
 
 ## Old School Thick Espresso
 Suitable level of pre-caffeination: moderate to high;
-Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
+Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no.
 
 ## Modern Tasty Espresso
 Suitable level of pre-caffeination: low to moderate;
-Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
+Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no.
 
 ## Emulating Other Machines
 Suitable level of pre-caffeination: high;
-Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no
+Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no.
