@@ -84,7 +84,7 @@ Ok.  I get it.  Written documentation is not Decent's strong suit.  Or maybe it'
 
 Currently what decent is bizarrely calling their "[manual](https://decentespresso.com/manual)" is actually a haphazard wiki on basecamp.  Mmkay.  It is faaaar from comprehensive.  A lot of the pages are actually just embedded youtube videos, which have a lot of interesting content, but often don't actually answer my questions, and sap my time and energy to wade through.  The "manual" does not seem to answer fundamental questions like
 * What are the precise [rules](#it-was-too-hard-to-figure-out-the-precise-rules-of-pressure-and-flow-profiles) of a pressure or flow profile (e.g. how is the decision made to transition from "pre-infuse" to "hold" in a flow profile)
-* How to save (and particularly how to revert) changes to profiles (the [video](https://youtu.be/_2aNvjL4IUI) for this one is particularly frustrating, and does not actually say how to save or revert changes, despite being titled "Using and Tweaking Presets")?
+* How to save (and particularly how to revert) [changes to profiles](#i-have-questions-and-confusions-about-making-changes-to-profiles) (the [video](https://youtu.be/_2aNvjL4IUI) for this one is particularly frustrating, and does not actually say how to save or revert changes, despite being titled "Using and Tweaking Presets")?
 * Whether there is a low-water sensor ([there is](#there-is-a-low-water-sensor), and it's based on pressure, but I ended up wading through a long video to answer that, which was one of my pre-buy questions)?
 * Or even: how to actually use the sliders that are pervasive in the app to make precise tweaks?
 
