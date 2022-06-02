@@ -18,7 +18,7 @@
 * **Sazerac** - 1.5 oz rye or Cognac, 0.25 oz Absinthe, one sugar cube, 3 dashes Peychaud's bitters, lemon peel garnish, chill glass, coat glass w/ Absinthe, serve up.
 * **Whiskey Sour** - 2 oz bourbon, 0.75 ounce lemon juice, 0.75 ounce simple syrup, orange wheel and cherry garnish.
 
-## Vodka (or maybe Gin)
+## Vodka
 * **Gimlet** - 2.5 oz gin or vodka, 0.5 oz lime, 0.5 oz simple syrup, shake w/ ice, serve up in coupe glass or on rocks, lime wheel garnish.
 * **Moscow Mule** - 2 oz vodka, half a lime, 4 to 6 oz ginger beer.
 
