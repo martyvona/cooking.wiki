@@ -1,47 +1,35 @@
-last word - 1 oz Green Chartreuse, 1 oz Gin, 1 oz Maraschino liqueur, 1 oz Lime juice
+## Gin
+* **Last Word** - 1 oz green Chartreuse, 1 oz gin, 1 oz Maraschino liqueur, 1 oz lime juice.
+* **Aviation** - 1.5 oz gin, 0.5 oz Maraschino liqueur, 0.25 oz Creme de Violette or Creme Yvette, 0.5 oz lemon juice, shake w/ ice, lemon peel or Maraschino cherry garnish.
+* **Flight Plan** - 1.5 oz Empress gin, 1/2 oz Maraschino liqueur, 0.25 oz Elderflower liqueur (e.g. St. Germain), 0.5 oz lemon juice, shake w/ ice, lemon peel or Maraschino cherry garnish. (Note: Adapted from a drink at Pine in Hanover NH.  I'm not sure if they created it, but if so, credit to them.)
+* **Negroni** - 1 oz gin, 1 oz Campari, 1 oz sweet vermouth, orange peel garnish.
+* **Vesper** - 2 oz gin, 0.5 oz vodka, 0.25 oz Lillet Blanc, lemon peel garnish.
+* **Martinez** - 1.5 oz gin, 1.5 oz sweet vermouth, 0.25 oz Maraschino liqueur, 2 dashes Angostura bitters, orange peel garnish.
+* **Cucumber Elderflower Gimlet** - 0.5 oz Hendrick's gin (or vodka) 1 oz St. Germain liqueur, 1 oz lime juice, one 2 in piece of peeled cucumber, quartered lengthwise and cut crosswise into 1/4 in thick pieces, shake w/ ice, thinly sliced unpeeled cucumber round garnish.
+* **Gin & Tonic w/ Suze** - 1.5 oz gin, 0.25 oz Suze, 0.25 oz lime juice, 1 dash Angostura bitters, tonic, garnish with lime wheel.
+* **Bees Knees** - 2 oz gin, 0.75 oz lemon juice, 0.5 oz honey syrup (water and honey 1:1), or shake 1 oz honey with 1 oz lemon juice in a jar, shake w ice, garnish w lemon peel.
 
-paper plane - 3/4 oz bourbon, 3/4 oz Aperol, 3/4 oz Amoro Nonino Quintessentia, 3/4 oz lemon juice.  Shake w/ ice, optional lemon twist garnish.
+## Whiskey
+* **Paper Plane** - 0.75 oz bourbon, 0.75 oz Aperol, 0.75 oz Amoro Nonino Quintessentia, 0.75 oz lemon juice, shake w/ ice, optional lemon twist garnish.
+* **Boulevardier** -  1 oz rye or bourbon, 1 oz Campari, 1 oz sweet vermouth, orange peel or cherry garnish.  (Note: This is a Negroni with whiskey instead of gin.)
+* **Manhattan** - 2 oz rye or Canadian whisky, 0.75 oz sweet vermouth, dash Angostura bitters, cherry garnish.
+* **Old Fashioned** - 1.5 oz bourbon or rye, 2 dashes Angostura bitters, 1 sugar cube, few dashes plain water, [clear large ice](https://www.amazon.com/True-Cubes-Clear-Cube-Tray/dp/B07422QWCP), orange peel and/or cherry garnish.
+* **Vieux Carre** - 0.75 ounce rye, 0.75 ounce Cognac, 0.75 ounce sweet vermouth, 0.5 tsp Benedictine, 1 dash Peychaud's bitters, 1 dash Angostura bitters, stir with ice, serve like old fashioned.
+* **Sazerac** - 1.5 oz rye or Cognac, 0.25 oz Absinthe, one sugar cube, 3 dashes Peychaud's bitters, lemon peel garnish, chill glass, coat glass w/ Absinthe, serve up.
+* **Whiskey Sour** - 2 oz bourbon, 0.75 ounce lemon juice, 0.75 ounce simple syrup, orange wheel and cherry garnish.
 
-flight plan - 1 1/2 oz Empress Gin, 1/2 oz Maraschino liqueur, 1/4 oz St Germain Elderflower liqueur, 1/2 oz lemon juice.  Shake w/  ice, lemon peel or Maraschino cherry garnish.
+## Vodka (or maybe Gin)
+* **Gimlet** - 2.5 oz gin or vodka, 0.5 oz lime, 0.5 oz simple syrup, shake w/ ice, serve up in coupe glass or on rocks, lime wheel garnish.
+* **Moscow Mule** - 2 oz vodka, half a lime, 4 to 6 oz ginger beer.
 
-aviation - 1 1/2 oz Gin, 1/2 oz Maraschino liqueur, 1/4 oz Creme de violette or Creme Yvette, 1/2 oz Lemon juice.  Shake w/ ice, lemon peel or Maraschino cherry garnish.
+## Tequila
+* **Hazel Drop** - 2 oz tequila reposado, 1 oz Benedictine, 1 dash Angostura bitters, twist of lime, stir w ice, coupe glass.  (Note: If I remember correctly this was created by my friend Nathalie Kapp and we came up with the name together.)
+* **Margarita** - 2 oz tequila, 1 oz Cointreau, 1 oz lime juice, shake w/ ice, garnish w/ lime wheel and salted rim.
 
-gimlet - 2 1/2 oz gin or vodka, 1/2 oz lime,1/2 oz simple syrup.  Shake w/ ice, serve up or on rocks, lime wheel garnish.
+## Rum
+* **Daquiri** - 2 oz white rum, 0.75 oz lime juice, 0.75 oz simple syrup, lime wheel garnish.
+* **Beachcomber** - 2 oz white rum, 0.75 oz Cointreau, 0.25 oz Maraschino liquor, 0.75 oz lime juice, 0.25 oz simple syrup, 0.5 cup crushed ice, blend.
 
-negroni - 1 oz Gin, 1 oz Campari, 1 oz Sweet Vermouth, orange peel garnish.
+## Cognac
+* **sidecar** - 2 oz Cognac, 0.75 oz Lemon juice, 0.75 oz Cointreau, twist of lime, sugar rim garnish.
 
-Hazel drop - 2oz tequila reposado, 1oz Benedictine, 1dash angostura, lime twist.  Stir w ice, coupe glass.
-
-boulevardier -  1 oz to 1.5 oz rye or bourbon, 1 oz Campari, 1 oz Sweet Vermouth, orange peel or cherry garnish.
-
-manhattan - 2 oz Rye or Canadian whisky, 3/4 oz Sweet Vermouth, dash Angostura bitters, cherry garnish.
-
-old fashioned - 1 1/2 oz Bourbon or Rye, 2 dashes Angostura bitters, 1 Sugar cube, Few dashes plain water, orange peel and/or cherry garnish.
-
-vieux carre - 1/2 tsp Benedictine, 1 dash Peychaud’s Bitters, 1 dash Angostura Bitters, 3/4 ounce rye, 3/4 ounce cognac, 3/4 ounce sweet vermouth - stir with ice, serve like old fashioned.
-
-sazerac - 1/4 oz Absinthe, One sugar cube, 1 1/2 oz Rye or Cognac, 3 dashes Peychaud's Bitters, lemon peel garnish - coat old fashioned glass with absinthe, chill glass, serve without ice.
-
-moscow mule - 1 half lime, 2 ounces vodka, 4 to 6 ounces ginger beer.
-
-vesper - 1/2 oz Vodka, 2 oz Gin, 1/4 oz Lillet Blanc, lemon peel garnish.
-
-daquiri - 2 ounces white rum, 3/4 ounce lime juice, 3/4 ounce simple syrup, lime wheel garnish.
-
-whiskey sour - 2 ounces bourbon, 3/4 ounce lemon juice, 3/4 ounce simple syrup, 1/2 orange wheel + cherry garnish.
-
-sidecar - 2 oz Cognac, 3/4 oz Lemon juice, 3/4 oz Cointreau, lime twist & sugar rim garnish.
-
-martinez - 1.5 oz Gin, 1.5 oz Sweet Vermouth, 1/4 oz Maraschino liqueur, 2 dashes Angostura bitters, orange peel garnish.
-
-beachcomber - 2 oz white rum, 0.75 oz Cointreau, 0.25 oz Maraschino liquer, 0.75 oz lime juice, 0.25 oz simple syrup, 1/2 cup crushed ice - blend.
-
-gin & tonic w/ Suze - 1 1/2 ounces gin, 1/2 ounce Suze, 1/4 ounce lime juice, 1 dash Angostura bitters, tonic, garnish with lime wheel.
-
-Gin basil smash- 2 ounces gin, 1 ounce lemon juice, 2/3 ounce simple syrup, small bunch basil leaves, basil sprig garnish.
-
-Cucumber elderflower gimlet 1/2 oz Hendrick’s gin (or vodka, if you don’t like gin) 1 ounce St. Germain liqueur, 1 ounce lime juice, one 2in piece of peeled cucumber, quartered lengthwise and cut crosswise into 1/4in thick pieces.  Shake vigorously with ice 30 sec.  Thinly sliced unpeeled cucumber round for garnish.
-
-Margarita - 2oz tequila, 1oz cointreau, 1oz lime juice.   Shake w ice.  Garnish w lime wheel and salted rim.
-
-Bees knees - 2 oz gin, 3/4 oz lemon juice, 1/2 oz honey syrup (water and honey 1:1). (Or, shake 1oz honey with 1oz lemon juice in a jar.)  Shake w ice, garnish w lemon peel.
