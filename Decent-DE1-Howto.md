@@ -18,7 +18,7 @@ Another major factor is that the DE1 *is capable* of all these different use-cas
 
 ## A Nice Latte
 Level of Pre-Caffeination: none;
-Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): yes
+Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): yes, if grind is already reasonably dialed in
 
 ## Old School Thick Espresso
 Level of Pre-Caffeination: moderate to high;
