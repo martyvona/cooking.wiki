@@ -86,7 +86,7 @@ Currently what decent is bizarrely calling their "[manual](https://decentespress
 * What are the precise [rules](#it-was-too-hard-to-figure-out-the-precise-rules-of-pressure-and-flow-profiles) of a pressure or flow profile (e.g. how is the decision made to transition from "pre-infuse" to "hold" in a flow profile)
 * How to save (and particularly how to revert) [changes to profiles](#i-have-questions-and-confusions-about-making-changes-to-profiles) (the [video](https://youtu.be/_2aNvjL4IUI) for this one is particularly frustrating, and does not actually say how to save or revert changes, despite being titled "Using and Tweaking Presets")?
 * Whether there is a low-water sensor ([there is](#there-is-a-low-water-sensor), and it's based on pressure, but I ended up wading through a long video to answer that, which was one of my pre-buy questions)?
-* Or even: how to actually use the sliders that are pervasive in the app to make precise tweaks?
+* Or even: how to actually [use the sliders](#it-took-me-a-day-to-figure-out-how-to-use-the-sliders-in-the-app) that are pervasive in the app to make precise tweaks?
 
 Decent: please create and maintain a comprehensive, well organized, hierarchical, written (not video) manual with illustrations and everything.  And please don't gate access to it or crowdsource it.  It should say all there is to say about each bit of user-exposed hardware on the machine and detail every little feature and function of the software.  I realize how hard and expensive this actually would be with both the hardware and software constantly evolving.  Yup.
 
