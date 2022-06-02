@@ -1,4 +1,71 @@
-## Basecamp: Wha?
+# Pros
+## Electromechanical
+### This machine is small.
+### This machine is beautiful.
+### It is super quiet.
+### It heats up SO FAST.
+### The placement and workflow of the water reservoir is smart.
+### The mirror for watching the portafilter is awesome.
+### There is a low water sensor.
+### The milk steaming experience is amazing.
+### Pressure, flow, and temperature control, range, and stability seem great.
+### There is a deep understanding here of pressure, flow, and resistance.
+[Ohm's Law](https://en.wikipedia.org/wiki/Ohm%27s_law#Hydraulic_analogy)
+
+## Tablet
+### The tablet is actually great.
+### The tablet app is open source.
+### The tablet is unlocked.
+### The tablet comes preinstalled with a reasonable set of basic apps.
+
+## Software
+### There are profiles to make reasonably failsafe espresso.
+### There are profiles to make potentially outstanding espresso.
+### There are profiles to make specific subtypes of espresso.
+### There are profiles to try out the style of other machines.
+
+## Community, Support, Documentation
+### People are making and selling aftermarket mods that I want.
+### Decent provides sufficient information to build hardware and software add-ons.
+### A lot of people are contributing knowledge.
+### Direct support from Decent is fast and extensive.
+
+# Cons and Nits
+
+## Electromechanical
+### Why is the front panel power button a toggle switch?
+### The reservoir seems very small.
+### The reservoir has no cover.  Really?
+### I'd prefer to have the option to get a tough food-grade plastic drip tray and reservoir vs ceramic.
+### The drip tray grill is surprisingly chintzy.
+### I have questions and confusions about scales.
+### It's too easy to accidentally touch the grouphead controller touch zones.
+### Pucks are not dry.
+### There is no cup rail.
+### The firmware was already out of date at unboxing.
+
+## Tablet
+### I want more flexibility with screensavers.
+### A cleaner way to multipurpose the tablet for other kitchen tasks would be nice.
+### The tablet arrived dead.
+### The tablet app was already out of date at unboxing.
+
+## Software
+### I have questions and confusions about making changes to profiles.
+### It took me a day to figure out how to use the sliders in the app.
+### It was too hard to figure out the precise rules of "pressure" and "flow" profiles.
+### I am too often surprised by early shot termination.
+### Touch zones without icons are Bad.
+### The time and volume numeric UI is confusing.
+### Why not show target steam temps and technique on the screen?
+### Where is the shot history?
+### Sometimes the app UI has glitches such as incorrect blank areas.
+### Why does the app sometimes tell me to use the grouphead controller to do things?
+### I don't understand the division of labor between the tablet app and the firmware.
+### Step transitions should be optionally shown on graphs.
+
+## Community, Support, Documentation
+### Basecamp: Wha?
 [This](https://3.basecamp.com/3671212/buckets/7351439/messages/4991987066) pretty much sums it up.  Basecamp is not designed or intended for what Decent is using it for.  It's not pretty and IMO it's not fun.  I understand and admire that Decent is fostering a community of users.  And I *greatly* appreciate the almost always kind, prompt, and useful responses and that John Buckman and many other Decent employees frequently post.
 
 I bet Basecamp kind of grew organically.  It probably made perfect sense back in a time when the company plus community (beta testers etc) were just a few dozen or maybe a few hundred people.  But there are more than 5k members now, and basecamp is definitely showing its limitations.  Also see: [there is no actual manual](#there-is-no-actual-manual).
@@ -19,59 +86,18 @@ Currently what decent is bizarrely calling their "manual" is actually a haphazar
 
 Decent: please create and maintain a comprehensive, well organized, hierarchical, written (not video) manual with illustrations and everything.  And please don't gate access to it.  It should say all there is to say about each bit of user-exposed hardware on the machine and each and every feature and function of the tablet.
 
-Why is the front panel power button a toggle switch?
+## I'd like more help with visual diagnosis of the bottomless portafilter.
+## There should be a concise flowchart for dialing in and common tweaks for common issues.
+## I selected fedex shipping but got UPS.
+## Shipping did not require signature.
 
-The reservoir seems very small.
 
-The reservoir has no cover.  Really?
 
-I'd prefer to have the option to get a tough food-grade plastic drip tray and reservoir vs ceramic.
 
-The drip tray grill is surprisingly chintzy.
 
-I have questions and confusions about scales.
 
-I have questions and confusions about making changes to profiles.
 
-It took me a day to figure out how to use the sliders in the app.
 
-I want more flexibility with screensavers.
 
-A cleaner way to multipurpose the tablet for other kitchen tasks would be nice.
 
-I am too often surprised by early shot termination.
-
-It was too hard to figure out the precise rules of "pressure" and "flow" profiles.
-
-Touch zones with no icons are Bad.
-
-It's too easy to accidentally touch the grouphead controller touch zones.
-
-Pucks are not dry.
-
-Why not show target steam temps and technique on the screen?
-
-Where is the shot history?
-
-Step transitions should be optionally shown on graphs.
-
-I'd like more help with visual diagnosis with the bottomless portafilter.
-
-There should be a concise flowchart for dialing in and common tweaks for common issues.
-
-There is no cup rail.
-
-The tablet arrived dead.
-
-The firmware and tablet app are already out of date at unboxing.
-
-I selected fedex shipping but got UPS.
-
-Shipping did not require signature.
-
-Sometimes the app UI has glitches such as incorrect blank areas.
-
-Why does the app sometimes tell me to use the grouphead controller to do things?
-
-I don't understand the division of labor between the tablet app and the firmware.
 
