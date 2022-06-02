@@ -1,4 +1,4 @@
-As I've been learning more about espresso and working with the Decent DE1, I have begun to realize that there isn't just one kind of thing I want to do.  Really there are at least 4 different use cases for me:
+As I've been learning more about espresso and working with the [Decent DE1](https://decentespresso.com/overview), I have begun to realize that there isn't just one kind of thing I want to do.  Really there are at least 4 different use cases for me:
 
 * [I just want a nice latte](#a-nice-latte)
 * [I want an old school "thick" espresso](#old-school-thick-espresso)
