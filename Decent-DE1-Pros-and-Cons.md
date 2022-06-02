@@ -74,22 +74,22 @@ As a professional software developer it was quite confusing to me that I kept se
 
 Is Decent trying to get their users to crowdsource things like documentation and support that they should be doing on their own?  Yes, a bit, though they are forthcoming with support whenever asked.
 
-## There are at least *four* separate Decent chat communities, and three are gated.
+### There are at least *four* separate Decent chat communities, and three are gated.
 Why is the Decent basecamp a gated community?  I guess there may be reasons but it rubs me the wrong way a little, and it has practical downsides like not being effectively google-able, and inevitably leading to splinter communities like what seems to be going on over in the massive and useful (and google-able) but kind of hard to explore forums on [home-barista.com](https://www.home-barista.com/forums/search.php?keywords=de1), where searching for "de1" currently returns almost 4k matches.  Presented about 10 per page in reverse chronological order, of course, because clicking is fun.
 
 Whoa.  Just as I was writing this I stumbled on this gobsmacking info: In addition to all the conversations going on in the [Decent Diaspora](https://3.basecamp.com/3671212/projects/7351439), which is part of the [Decent Basecamp](https://3.basecamp.com/3671212/projects), and also in addition to all those threads on [home-barista.com](https://www.home-barista.com/forums/search.php?keywords=de1), we further have the [Decent Forum](https://decentforum.com) ([explanation](https://3.basecamp.com/3671212/buckets/7351439/messages/4563105306) on basecamp) **and** the [Decent Discord](https://discord.com/channels/795391195852308501) ([explanation](https://3.basecamp.com/3671212/buckets/7351439/messages/4141407137) on basecamp).  Different info and conversations going on in 4 different places, two of which I didn't even know about until this moment, and three of which are gated.  Whoa.
 
-## There is no actual manual.
+### There is no actual manual.
 Ok.  I get it.  Written documentation is not Decent's strong suit.  Or maybe it's even a corner they are consciously cutting.  No, I don't want a paper manual, and I'm fine that there was not even the slightest hint of physical documentation in the box.  But.  There should be an online manual.  It should be accessible *before purchase*.  Currently you get access to the private Basecamp only after purchase.
 
 Currently what decent is bizarrely calling their "manual" is actually a haphazard wiki on basecamp.  Mmkay.  It is faaaar from comprehensive.  A lot of the pages are actually just embedded youtube videos, which have a lot of interesting content, but often don't actually answer my questions, and sap my time and energy to wade through.  The "manual" does not seem to answer fundamental questions like what are the precise rules of a pressure or flow profile (e.g. how is the decision made to transition from "pre-infuse" to "hold" in a flow profile)?  How to save (and particularly how to revert) changes to profiles (the video for this one is particularly frustrating)? Whether there is a low-water sensor (there is, and it's based on pressure, but I had to wade through a long video to answer that, which was one of my pre-buy questions)? Or even: how to actually use the sliders that are pervasive in the app?
 
 Decent: please create and maintain a comprehensive, well organized, hierarchical, written (not video) manual with illustrations and everything.  And please don't gate access to it.  It should say all there is to say about each bit of user-exposed hardware on the machine and each and every feature and function of the tablet.
 
-## I'd like more help with visual diagnosis of the bottomless portafilter.
-## There should be a concise flowchart for dialing in and common tweaks for common issues.
-## I selected fedex shipping but got UPS.
-## Shipping did not require signature.
+### I'd like more help with visual diagnosis of the bottomless portafilter.
+### There should be a concise flowchart for dialing in and common tweaks for common issues.
+### I selected fedex shipping but got UPS.
+### Shipping did not require signature.
 
 
 
