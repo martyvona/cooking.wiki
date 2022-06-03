@@ -64,6 +64,7 @@ https://sworksdesign.com/Flat-Style-Cup-Tray-Decent-Espresso-p322291377
 
 ## Software
 ### I have questions and confusions about making changes to profiles.
+https://www.youtube.com/watch?v=CpbNq51s2PI
 ### It took me a day to figure out how to use the sliders in the app.
 ### It was too hard to figure out the precise rules of "pressure" and "flow" profiles.
 ### I am too often surprised by early shot termination.
@@ -71,6 +72,8 @@ https://sworksdesign.com/Flat-Style-Cup-Tray-Decent-Espresso-p322291377
 ### The time and volume numeric UI is confusing.
 ### Why not show target steam temps and technique on the screen?
 ### Where is the shot history?
+https://www.home-barista.com/marketplace/decent-espresso-news-t66649-1000.html#p855904
+https://visualizer.coffee
 ### Sometimes the app UI has glitches such as incorrect blank areas.
 ### Why does the app sometimes tell me to use the grouphead controller to do things?
 ### I don't understand the division of labor between the tablet app and the firmware.
