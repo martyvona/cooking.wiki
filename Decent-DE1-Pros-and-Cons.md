@@ -44,9 +44,12 @@ https://3.basecamp.com/3671212/buckets/7351439/messages/4997187533
 https://3.basecamp.com/3671212/buckets/7351439/messages/4141415561
 
 ### I have questions and confusions about scales.
+https://sworksdesign.com/Drip-Tray-Scale-Adapter-Decent-Espresso-p322294183
 ### It's too easy to accidentally touch the grouphead controller touch zones.
 ### Pucks are not dry.
 ### There is no cup rail.
+https://sworksdesign.com/Folded-Style-Cup-Rail-Decent-Espresso-p320741694
+https://sworksdesign.com/Flat-Style-Cup-Tray-Decent-Espresso-p322291377
 ### The firmware was already out of date at unboxing.
 ### Firmware update takes 45 minutes.
 
