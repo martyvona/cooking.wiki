@@ -38,3 +38,4 @@ https://www.youtube.com/watch?v=nYFb43tEylk
 ## Emulating Other Machines
 Suitable level of pre-caffeination: high;
 Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no.
+https://www.reddit.com/r/espresso/comments/s7vkr0/comment/htdndhk/?utm_source=share&utm_medium=web2x&context=3
