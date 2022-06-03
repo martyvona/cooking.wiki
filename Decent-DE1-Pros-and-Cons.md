@@ -44,7 +44,9 @@ https://3.basecamp.com/3671212/buckets/7351439/messages/4997187533
 https://3.basecamp.com/3671212/buckets/7351439/messages/4141415561
 
 ### I have questions and confusions about scales.
+https://www.brewingwitheuan.com/shop/p/drip-tray-cover-for-acaia-lunar
 https://sworksdesign.com/Drip-Tray-Scale-Adapter-Decent-Espresso-p322294183
+https://decentforum.com/t/alternative-scale-stand-ideas/4513
 ### It's too easy to accidentally touch the grouphead controller touch zones.
 ### Pucks are not dry.
 ### There is no cup rail.
