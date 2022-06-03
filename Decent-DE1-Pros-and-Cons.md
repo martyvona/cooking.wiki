@@ -38,11 +38,17 @@
 ### The reservoir has no cover.  Really?
 ### I'd prefer to have the option to get a tough food-grade plastic drip tray and reservoir vs ceramic.
 ### The drip tray grill is surprisingly chintzy.
+https://www.brewingwitheuan.com/shop/p/drip-tray-cover-for-acaia-lunar
+https://3.basecamp.com/3671212/buckets/7351439/messages/4141411298
+https://3.basecamp.com/3671212/buckets/7351439/messages/4997187533
+https://3.basecamp.com/3671212/buckets/7351439/messages/4141415561
+
 ### I have questions and confusions about scales.
 ### It's too easy to accidentally touch the grouphead controller touch zones.
 ### Pucks are not dry.
 ### There is no cup rail.
 ### The firmware was already out of date at unboxing.
+### Firmware update takes 45 minutes.
 
 ## Tablet
 ### I want more flexibility with screensavers.
@@ -84,7 +90,7 @@ Whoa.  Just as I was writing this I stumbled on this gobsmacking info: In additi
 ### There is no actual manual.
 Ok.  I get it.  Written documentation is not Decent's strong suit.  Or maybe it's even a corner they are consciously cutting.  No, I don't want a paper manual, and I'm fine that there was not even the slightest hint of physical documentation in the box.  But.  There should be an online manual.  It should be accessible *before purchase*.  Currently you get access to the private Basecamp only after purchase.
 
-Currently what decent is bizarrely calling their "[manual](https://decentespresso.com/manual)" is actually a haphazard wiki on basecamp.  Mmkay.  It is faaaar from comprehensive.  A lot of the pages are actually just embedded youtube videos, which have a lot of interesting content, but often don't actually answer my questions, and sap my time and energy to wade through.  The "manual" does not seem to answer fundamental questions like
+Currently what decent is bizarrely calling their "[manual](https://decentespresso.com/manual)" is actually a haphazard wiki on basecamp.  Mmkay.  It is far from comprehensive.  A lot of the pages are actually just embedded youtube videos, which have a lot of interesting content, but often don't actually answer my questions, and sap my time and energy to wade through.  The "manual" does not seem to answer fundamental questions like
 * What are the precise [rules](#it-was-too-hard-to-figure-out-the-precise-rules-of-pressure-and-flow-profiles) of a pressure or flow profile (e.g. how is the decision made to transition from "pre-infuse" to "hold" in a flow profile)?
 * How to save (and particularly how to revert) [changes to profiles](#i-have-questions-and-confusions-about-making-changes-to-profiles) (the [video](https://youtu.be/_2aNvjL4IUI) for this one is particularly frustrating, and does not actually say how to save or revert changes, despite being titled "Using and Tweaking Presets")?
 * Whether there is a low-water sensor ([there is](#there-is-a-low-water-sensor), and it's based on pressure, but I ended up wading through a long video to answer that, which was one of my pre-buy questions)?
