@@ -40,6 +40,7 @@ https://decentforum.com/t/a-react-gui-for-pyde1/4167/61
 https://decentforum.com/t/pyde1-gui-companion-brainstorming/1811/46
 https://3.basecamp.com/3671212/buckets/7351439/documents/4994850262
 https://imgur.com/a/CVAtaST
+https://www.reddit.com/r/espresso/comments/s7vkr0/decent_espresso_machine_thoughts/
 
 
 # Cons and Nits
