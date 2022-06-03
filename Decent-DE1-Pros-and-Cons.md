@@ -29,6 +29,15 @@
 ### Decent provides sufficient information to build hardware and software add-ons.
 ### A lot of people are contributing knowledge.
 ### Direct support from Decent is fast and extensive.
+### Third-party UI software is in progress.
+https://github.com/jeffsf/pyDE1
+https://www.bevandjeff.com/KEpyDE1
+https://discord.com/channels/795391195852308501/857094809465520128
+https://decentforum.com/t/pyde1-alternative-control-software-for-a-de1/1802/94
+https://decentforum.com/t/a-react-gui-for-pyde1/4167/61
+https://decentforum.com/t/pyde1-gui-companion-brainstorming/1811/46
+https://3.basecamp.com/3671212/buckets/7351439/documents/4994850262
+
 
 # Cons and Nits
 
