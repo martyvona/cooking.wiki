@@ -23,10 +23,12 @@ Suitable for [Normal People](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoN
 ## Old School Thick Espresso
 Suitable level of pre-caffeination: moderate to high;
 Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no.
+https://www.home-barista.com/espresso-machines/is-body-espresso-on-de1-thinner-t59159-40.html#p659832
 
 ## Modern Tasty Espresso
 Suitable level of pre-caffeination: low to moderate;
 Suitable for [normal people](https://www.youtube.com/post/UgkxUaGo62a2F0sp_DZAoNI6drfiNcGT0U6_): no.
+https://www.home-barista.com/espresso-machines/de1-extraction-recipes-t57755.html
 
 ## Emulating Other Machines
 Suitable level of pre-caffeination: high;
