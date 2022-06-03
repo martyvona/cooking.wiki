@@ -39,6 +39,7 @@ https://decentforum.com/t/pyde1-alternative-control-software-for-a-de1/1802/94
 https://decentforum.com/t/a-react-gui-for-pyde1/4167/61
 https://decentforum.com/t/pyde1-gui-companion-brainstorming/1811/46
 https://3.basecamp.com/3671212/buckets/7351439/documents/4994850262
+https://imgur.com/a/CVAtaST
 
 
 # Cons and Nits
@@ -101,6 +102,8 @@ I bet Basecamp kind of grew organically.  It probably made perfect sense back in
 As a professional software developer it was quite confusing to me that I kept seeing references to Decent's Basecamp as I was doing pre-buy research.  Though the places where I've worked haven't actually used basecamp, I kind of thought I knew what it was, and that did not seem to match with what I was hearing about how Decent seemed to be using it (and now I think I was not wrong).  Why would decent expose their basecamp to their user community?  Isn't basecamp a thing designed for internal collaboration within company teams?  Was I just mistaken about what Basecamp currently actually is or can be?  Nope, not really.
 
 Is Decent having users crowdsource documentation that they should be doing on their own at this pricepoint?  Yup, to a fair extent, IMO.  Though they seem very forthcoming with direct support whenever asked.  Also see: [there is no actual manual](#there-is-no-actual-manual).
+
+https://www.reddit.com/r/espresso/comments/s7vkr0/comment/hti5a5v/?utm_source=share&utm_medium=web2x&context=3
 
 ### There are at least *four* separate Decent chat communities, and three are gated.
 Why is the Decent basecamp a gated community?  I guess there may be reasons but it rubs me the wrong way a little, and it has practical downsides like not being effectively google-able, and inevitably leading to splinter communities like what seems to be going on over in the massive and useful (and google-able) but kind of hard to explore forums on [home-barista.com](https://www.home-barista.com/forums/search.php?keywords=de1), where searching for "de1" currently returns almost 4k matches.  Presented about 10 per page in reverse chronological order, of course, because clicking is fun.  Oh, this just in, it appears that John Buckman (founder of Decent) has a long running [Decent Espresso News](https://www.home-barista.com/marketplace/decent-espresso-news-t66649.html) thread on home-barista.com that is frequently updated.
