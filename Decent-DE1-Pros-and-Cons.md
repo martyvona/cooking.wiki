@@ -4,6 +4,8 @@
 ### This machine is beautiful.
 ### It is super quiet.
 ### It heats up SO FAST.
+### It is relatively low power.
+https://www.home-barista.com/marketplace/decent-espresso-news-t66649-1050.html#p861926
 ### The placement and workflow of the water reservoir is smart.
 ### The mirror for watching the portafilter is awesome.
 ### There is a low water sensor.
