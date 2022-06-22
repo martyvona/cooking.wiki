@@ -29,6 +29,7 @@ https://www.home-barista.com/marketplace/decent-espresso-news-t66649-1050.html#p
 ## Community, Support, Documentation
 ### People are making and selling aftermarket mods that I want.
 ### Decent provides sufficient information to build hardware and software add-ons.
+https://3.basecamp.com/3671212/buckets/7351439/documents/4994848429
 ### A lot of people are contributing knowledge.
 ### Direct support from Decent is fast and extensive.
 ### Third-party UI software is in progress.
