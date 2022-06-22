@@ -94,6 +94,10 @@ https://3.basecamp.com/3671212/buckets/7351439/messages/5048378793
 ### Why does the app sometimes tell me to use the grouphead controller to do things?
 ### I don't understand the division of labor between the tablet app and the firmware.
 ### Step transitions should be optionally shown on graphs.
+### I've had to restart the app and machine several times.
+At one point touching anything on the GHC would only trigger the hot water function.  Had to restart the machine with the back panel switch to recover from that.
+
+At another point the tablet app was acting bizarrely slow.  Solved by killing and restarting the app.
 
 ## Community, Support, Documentation
 ### Basecamp: Wha?
